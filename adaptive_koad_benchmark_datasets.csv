@@ -1,0 +1,4 @@
+Dataset,Samples,Features,Classes,Repeats,Test fraction,Split seed
+Breast Cancer Wisconsin (Diagnostic),569,30,2,10,0.25,42
+Wine Recognition,178,13,3,10,0.25,42
+Optical Handwritten Digits,1797,64,10,10,0.25,42

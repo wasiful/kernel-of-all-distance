@@ -1,0 +1,22 @@
+Dataset,Method,Repeats,Accuracy mean,Accuracy std,Balanced accuracy mean,Macro F1 mean,Fit time (s) mean,Predict time (s) mean,Total time (s) mean
+Breast Cancer Wisconsin (Diagnostic),Linear SVM (flat baseline),10,96.71%,0.74%,96.50%,96.48%,0.007958,0.002047,0.010004
+Breast Cancer Wisconsin (Diagnostic),Radial lift + Linear SVM,10,96.78%,0.68%,96.51%,96.55%,0.006848,0.002136,0.008985
+Breast Cancer Wisconsin (Diagnostic),Standard RBF SVM,10,97.13%,0.90%,96.83%,96.92%,0.007155,0.003063,0.010218
+Breast Cancer Wisconsin (Diagnostic),Direct IMQ SVM,10,96.71%,1.36%,96.23%,96.46%,0.009343,0.003615,0.012959
+Breast Cancer Wisconsin (Diagnostic),Original KoAD + Linear SVM,10,95.45%,1.81%,95.42%,95.16%,0.040745,0.003988,0.044734
+Breast Cancer Wisconsin (Diagnostic),Original KoAD + Linear SVM (C=0.01),10,94.13%,1.48%,93.28%,93.65%,0.044875,0.005341,0.050216
+Breast Cancer Wisconsin (Diagnostic),"Adaptive KoAD (learned a,b,c functions)",10,96.22%,1.15%,95.95%,95.95%,0.669612,0.008163,0.677776
+Optical Handwritten Digits,Linear SVM (flat baseline),10,96.00%,0.46%,95.98%,95.98%,0.372270,0.004535,0.376805
+Optical Handwritten Digits,Radial lift + Linear SVM,10,96.07%,0.41%,96.05%,96.05%,0.348400,0.004549,0.352948
+Optical Handwritten Digits,Standard RBF SVM,10,98.13%,0.47%,98.12%,98.13%,0.055393,0.027243,0.082636
+Optical Handwritten Digits,Direct IMQ SVM,10,97.04%,0.55%,97.04%,97.04%,0.107315,0.019079,0.126394
+Optical Handwritten Digits,Original KoAD + Linear SVM,10,93.98%,1.43%,93.95%,93.94%,0.142689,0.015213,0.157901
+Optical Handwritten Digits,Original KoAD + Linear SVM (C=0.01),10,86.62%,1.47%,86.51%,86.26%,0.099881,0.012240,0.112121
+Optical Handwritten Digits,"Adaptive KoAD (learned a,b,c functions)",10,94.84%,1.12%,94.84%,94.84%,3.646667,0.056132,3.702799
+Wine Recognition,Linear SVM (flat baseline),10,97.78%,1.48%,97.87%,97.73%,0.005370,0.001934,0.007304
+Wine Recognition,Radial lift + Linear SVM,10,96.89%,1.87%,96.91%,96.80%,0.005941,0.002358,0.008299
+Wine Recognition,Standard RBF SVM,10,98.89%,1.17%,98.80%,98.84%,0.005550,0.002286,0.007836
+Wine Recognition,Direct IMQ SVM,10,98.89%,1.17%,98.80%,98.84%,0.005594,0.002750,0.008344
+Wine Recognition,Original KoAD + Linear SVM,10,98.67%,1.87%,98.72%,98.69%,0.030321,0.002471,0.032791
+Wine Recognition,Original KoAD + Linear SVM (C=0.01),10,98.89%,1.57%,98.96%,98.98%,0.026652,0.002555,0.029207
+Wine Recognition,"Adaptive KoAD (learned a,b,c functions)",10,96.67%,2.82%,97.06%,96.78%,0.159325,0.004561,0.163887

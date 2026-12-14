@@ -1,0 +1,13 @@
+Dataset,Method,Repeats,Accuracy mean,Accuracy std,Balanced accuracy mean,Macro F1 mean,Fit time (s) mean,Predict time (s) mean,Total time (s) mean,Total time (s) std
+Breast Cancer Wisconsin (Diagnostic),Linear SVM (flat baseline),10,96.71%,0.74%,96.50%,96.48%,0.006817,0.002031,0.008848,0.001395
+Breast Cancer Wisconsin (Diagnostic),Radial lift + Linear SVM,10,96.78%,0.68%,96.51%,96.55%,0.007252,0.002363,0.009616,0.001077
+Breast Cancer Wisconsin (Diagnostic),Standard RBF SVM,10,97.13%,0.90%,96.83%,96.92%,0.008085,0.003447,0.011532,0.001776
+Breast Cancer Wisconsin (Diagnostic),Master-Kernel distance + Linear SVM,10,95.45%,1.81%,95.42%,95.16%,0.042322,0.005448,0.047770,0.006110
+Optical Handwritten Digits,Linear SVM (flat baseline),10,96.00%,0.46%,95.98%,95.98%,0.345955,0.003713,0.349668,0.057927
+Optical Handwritten Digits,Radial lift + Linear SVM,10,96.07%,0.41%,96.05%,96.05%,0.325740,0.004374,0.330114,0.063331
+Optical Handwritten Digits,Standard RBF SVM,10,98.13%,0.47%,98.12%,98.13%,0.051374,0.026782,0.078155,0.021154
+Optical Handwritten Digits,Master-Kernel distance + Linear SVM,10,93.98%,1.43%,93.95%,93.94%,0.142945,0.012838,0.155782,0.025862
+Wine Recognition,Linear SVM (flat baseline),10,97.78%,1.48%,97.87%,97.73%,0.005335,0.002045,0.007380,0.000850
+Wine Recognition,Radial lift + Linear SVM,10,96.89%,1.87%,96.91%,96.80%,0.006689,0.002652,0.009342,0.001554
+Wine Recognition,Standard RBF SVM,10,98.89%,1.17%,98.80%,98.84%,0.005668,0.002132,0.007801,0.002116
+Wine Recognition,Master-Kernel distance + Linear SVM,10,98.67%,1.87%,98.72%,98.69%,0.032262,0.003562,0.035824,0.009879

@@ -1,0 +1,4 @@
+Dataset,Description,Samples,Features,Classes,Class counts,Repeats,Test fraction,Split seed
+Breast Cancer Wisconsin (Diagnostic),569 samples; 30 numeric features; 2 classes,569,30,2,"{""0"": 212, ""1"": 357}",10,0.25,42
+Wine Recognition,178 samples; 13 numeric features; 3 classes,178,13,3,"{""0"": 59, ""1"": 71, ""2"": 48}",10,0.25,42
+Optical Handwritten Digits,"1,797 samples; 64 pixel-intensity features; 10 classes",1797,64,10,"{""0"": 178, ""1"": 182, ""2"": 177, ""3"": 183, ""4"": 181, ""5"": 182, ""6"": 181, ""7"": 179, ""8"": 174, ""9"": 180}",10,0.25,42
